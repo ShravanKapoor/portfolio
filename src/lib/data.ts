@@ -244,7 +244,23 @@ export const skillGroups = [
   },
 ];
 
-export const achievements: { title: string; detail: string }[] = [
+export const hobbies = {
+  title: "Hobbies",
+  label: "Photography",
+  blurb:
+    "Outside of work I shoot photographs, mostly landscapes, architecture and quiet moments from travel. A few favourites are below.",
+  portfolioUrl: "https://photographer-portfolio-three-beige.vercel.app",
+  photos: [
+    { src: "/photography/02.webp", alt: "A lake surrounded by forested mountains under a blue sky" },
+    { src: "/photography/03.webp", alt: "Black and white photo of an old stone fort gateway" },
+    { src: "/photography/07.webp", alt: "Black and white photo of a domed stone monument under a cloudy sky" },
+    { src: "/photography/16.webp", alt: "A small colourful temple on a lake with mountains behind" },
+    { src: "/photography/10.webp", alt: "A yak standing on a mountain trail" },
+    { src: "/photography/13.webp", alt: "Wide view of snow-capped mountains and clouds" },
+  ],
+};
+
+export const achievements:{ title: string; detail: string }[] = [
   // PLACEHOLDER — no achievements on record yet.
   // Add entries here: { title: "...", detail: "..." }
 ];

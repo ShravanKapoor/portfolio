@@ -29,13 +29,13 @@ export const metadata: Metadata = {
     title: `${profile.name} — ${profile.role}`,
     description: profile.tagline,
     type: "website",
-    images: ["/headshot.jpg"],
+    images: ["/headshot-2.jpg"],
   },
   twitter: {
     card: "summary_large_image",
     title: `${profile.name} — ${profile.role}`,
     description: profile.tagline,
-    images: ["/headshot.jpg"],
+    images: ["/headshot-2.jpg"],
   },
 };
 

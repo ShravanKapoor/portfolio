@@ -6,6 +6,7 @@ const links = [
   { href: "#experience", label: "Experience" },
   { href: "#skills", label: "Skills" },
   { href: "#education", label: "Education" },
+  { href: "#hobbies", label: "Hobbies" },
   { href: "#contact", label: "Contact" },
 ];
 
@@ -19,8 +20,8 @@ export default function Nav() {
         <a href="#top" className="font-display text-lg font-semibold tracking-tight whitespace-nowrap">
           Shravan Kapoor
         </a>
-        <div className="flex items-center gap-6">
-          <ul className="hidden sm:flex items-center gap-6 text-sm text-text-muted">
+        <div className="flex items-center gap-3 lg:gap-6">
+          <ul className="hidden md:flex items-center gap-4 lg:gap-6 text-sm text-text-muted">
             {links.map((l) => (
               <li key={l.href}>
                 <a href={l.href} className="hover:text-text transition-colors">
