@@ -109,21 +109,60 @@ export const projects: Project[] = [
       "A RAG pipeline paired with a rule engine that flags compliance violations against a document corpus and explains why, instead of making someone search PDFs by hand.",
     problem:
       "Reviewing documents against compliance requirements manually is slow and error-prone. This system maps regulatory requirements into a rule engine, pairs it with a RAG pipeline (Hugging Face embeddings + Qdrant) that retrieves relevant regulatory text, and flags violations with explanations — surfaced through a stakeholder dashboard for real-time, auditable reporting.",
-    stack: ["Python", "Hugging Face embeddings", "Qdrant", "Rule engine", "Dashboarding"],
+    stack: ["Node.js", "Express", "MongoDB", "Qdrant", "Hugging Face embeddings", "Claude"],
     role: "Built during internship at Sensation Software Solutions",
-    links: { repo: "PLACEHOLDER_REPO_LINK" },
+    links: { repo: "https://github.com/ShravanKapoor/Compliance-Analysis-Backend" },
     featured: true,
   },
   {
-    slug: "rag-qa-system",
-    name: "RAG Q&A System",
+    slug: "health-ai",
+    name: "Health.AI",
     oneLiner:
-      "A self-directed retrieval-augmented Q&A system built to understand the RAG stack end to end, from chunking to generation.",
+      "A calorie-first health app that works out your daily calorie and macro targets, then helps you track food and progress against them.",
     problem:
-      "Built to go deeper than tutorial-level RAG: covers chunking strategy, embedding choice, and retrieval quality, not just wiring an API together.",
-    stack: ["Python", "FAISS", "Sentence-Transformers", "Groq (Llama 3.1)"],
+      "Calorie tracking is tedious enough that people give up. Health.AI sets targets during onboarding and cuts down the typing with barcode scanning and AI photo and text estimates, alongside a food diary, progress charts, meal plans and an AI coach. In active development.",
+    stack: ["Next.js", "TypeScript", "Supabase", "Gemini", "PWA"],
     role: "Independent project",
-    links: { repo: "https://github.com/ShravanKapoor/rag-qa-system" },
+    links: {
+      repo: "https://github.com/ShravanKapoor/Health-ai",
+      demo: "https://health-ai-chi-six.vercel.app",
+    },
+    featured: true,
+  },
+  {
+    slug: "ai-notepad",
+    name: "AI Notepad",
+    oneLiner:
+      "An offline-first notepad with AI built into the editor: rewrite, summarize, and turn notes into tasks with due dates.",
+    problem:
+      "Notes, to-dos and AI chat usually live in three different places. This puts them together: a block editor with AI actions, tasks created from plain language such as \"call Rahul tomorrow 5pm\", reminders, and optional cloud sync. It installs as an app and works without internet, with AI and sync waiting for a connection.",
+    stack: ["Next.js", "TypeScript", "Tiptap", "Supabase", "Gemini / Groq", "IndexedDB"],
+    role: "Independent project",
+    links: { demo: "https://ai-notepad-lyart.vercel.app" },
+    featured: true,
+  },
+  {
+    slug: "resume-tailor-agent",
+    name: "Resume Tailor Agent",
+    oneLiner:
+      "A multi-agent workflow that reads a job post, researches the company, and writes a tailored resume and cover letter.",
+    problem:
+      "Tailoring a resume by hand for every job post is slow and repetitive. A LangGraph pipeline extracts the job requirements, searches the web for company context, rewrites the resume to match, and outputs ready-to-send .docx files.",
+    stack: ["Python", "LangGraph", "Groq", "Tavily"],
+    role: "Independent project",
+    links: { repo: "https://github.com/ShravanKapoor/resume-tailor" },
+    featured: true,
+  },
+  {
+    slug: "saathi-voice-agent",
+    name: "Saathi: Voice Check-in Agent for Elderly Parents",
+    oneLiner:
+      "A Hindi/Hinglish voice agent that checks in on elderly parents: mood, medicines, sleep, food and health.",
+    problem:
+      "Families who live apart can't always check on their parents every day. The current stage is the conversation engine: speech-to-text, a guided check-in flow, spoken replies and rule-based emergency detection. Scheduled phone calls, family reports and a dashboard are planned.",
+    stack: ["Python", "Groq", "Speech-to-text", "Text-to-speech"],
+    role: "Independent project (in progress)",
+    links: {},
     featured: true,
   },
   {
@@ -139,6 +178,31 @@ export const projects: Project[] = [
     featured: true,
   },
   {
+    slug: "rag-qa-system",
+    name: "RAG Q&A System",
+    oneLiner:
+      "A self-directed retrieval-augmented Q&A system built to understand the RAG stack end to end, from chunking to generation.",
+    problem:
+      "Built to go deeper than tutorial-level RAG: covers chunking strategy, embedding choice, and retrieval quality, not just wiring an API together.",
+    stack: ["Python", "FAISS", "Sentence-Transformers", "Groq (Llama 3.1)"],
+    role: "Independent project",
+    links: { repo: "https://github.com/ShravanKapoor/rag-qa-system" },
+    featured: false,
+  },
+  {
+    slug: "skribblay",
+    name: "Skribblay: Draw & Guess Game",
+    oneLiner: "Real-time multiplayer drawing-and-guessing game with chat guessing and live scores.",
+    problem: "Keeping every player's canvas, chat and score in sync in real time.",
+    stack: ["React", "Node.js", "Express", "Socket.IO"],
+    role: "Independent project",
+    links: {
+      repo: "https://github.com/ShravanKapoor/skribble-clone",
+      demo: "https://skribblay-you.onrender.com/",
+    },
+    featured: false,
+  },
+  {
     slug: "eazywed",
     name: "EazyWed",
     oneLiner:
@@ -148,7 +212,7 @@ export const projects: Project[] = [
     stack: ["MongoDB", "Express", "React", "Node.js"],
     role: "Independent project",
     links: { repo: "PLACEHOLDER_REPO_LINK", demo: "PLACEHOLDER_DEMO_LINK" },
-    featured: true,
+    featured: false,
   },
   {
     slug: "tour-travel-platform",
@@ -222,6 +286,7 @@ export const skillGroups = [
     label: "AI & Automation (Differentiator)",
     items: [
       "AI Agents & Multi-Agent Workflows",
+      "LangGraph",
       "RAG Pipelines",
       "LLM Integration (Claude, Groq/Llama)",
       "Hugging Face Embeddings",
@@ -232,7 +297,7 @@ export const skillGroups = [
   },
   {
     label: "Full-Stack Development",
-    items: ["React", "Node.js", "Express", "MongoDB"],
+    items: ["React", "Next.js", "TypeScript", "Node.js", "Express", "MongoDB", "Supabase"],
   },
   {
     label: "Programming & Tools",

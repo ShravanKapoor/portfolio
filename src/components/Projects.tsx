@@ -55,7 +55,7 @@ export default function Projects() {
                   ))}
                 </ul>
                 <div className="flex flex-col items-center gap-1 text-sm">
-                  {!isPlaceholder(p.links.repo) ? (
+                  {!isPlaceholder(p.links.repo) && (
                     <a
                       href={p.links.repo}
                       target="_blank"
@@ -64,8 +64,6 @@ export default function Projects() {
                     >
                       View repository
                     </a>
-                  ) : (
-                    <span className="text-text-faint">Repository link pending</span>
                   )}
                   {p.links.demo && !isPlaceholder(p.links.demo) && (
                     <a
@@ -102,6 +100,16 @@ export default function Projects() {
                   </a>
                 ) : (
                   <span className="font-mono-data text-xs text-text-faint shrink-0">—</span>
+                )}
+                {!isPlaceholder(p.links.demo) && (
+                  <a
+                    href={p.links.demo}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="font-mono-data text-xs text-text-faint hover:text-data shrink-0"
+                  >
+                    live demo
+                  </a>
                 )}
               </li>
             ))}
